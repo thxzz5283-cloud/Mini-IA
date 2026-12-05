@@ -13,8 +13,8 @@ app.get("/", (req, res) => {
     <html lang="pt-BR">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Mimi IA</title>
-    <body style="font-family:Arial;background:#fce7f3;padding:20px">
-      <h1>💗 Mimi IA</h1>
+    <body style="font-family:Arial;background:#ffffff;color:#111827;padding:20px">
+      <h1>💗 Mini IA</h1>
       <p>Sua assistente inteligente!</p>
       <div id="chat"></div>
       <input id="msg" placeholder="Digite sua pergunta..." style="width:75%;padding:12px">
@@ -55,7 +55,7 @@ app.post("/api/chat", async (req, res) => {
 
     const resposta = await client.responses.create({
       model: "gpt-6-luna",
-      instructions: "Você é a Mimi IA, uma assistente muito inteligente, simpática e prestativa. Responda em português brasileiro, explique com clareza, dê dicas úteis e ajude as pessoas.",
+      instructions: "Você é a Mini IA, uma assistente muito inteligente, simpática e prestativa. Responda em português brasileiro, explique com clareza, dê dicas úteis e ajude as pessoas.",
       input: mensagem
     });
     res.json({reply: resposta.output_text});
