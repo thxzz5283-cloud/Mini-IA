@@ -14,11 +14,11 @@ app.get("/", (req, res) => {
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Mimi IA</title>
     <body style="font-family:Arial;background:#ffffff;color:#111827;padding:20px">
-      <h1>💗 Mini IA</h1>
-      <p>Sua assistente inteligente!</p>
+      <div style="position:fixed;bottom:0;left:0;width:100%;background:white;padding:12px;box-sizing:border-box;display:flex;gap:8px;align-items:center">
       <div id="chat"></div>
-      <input id="msg" placeholder="Digite sua pergunta..." style="width:75%;padding:12px">
-      <button onclick="enviar()">Enviar</button>
+      <input id="msg" placeholder="Pergunte alguma coisa..." style="width:75%;padding:14px;border:1px solid #ddd;border-radius:20px">
+      <button onclick="enviar()" style="padding:14px;background:#111827;color:white;border:0;border-radius:20px">Enviar</button>
+      </div>
       <script>
         async function enviar() {
           const campo = document.getElementById("msg");
